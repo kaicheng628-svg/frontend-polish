@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Polish"
+  short_description: "在现有页面上优化信息层级与交互细节，保留品牌、功能和数据"
+  default_prompt: "用 $frontend-polish 在现有页面上做局部精修，保留品牌、内容和功能，减少模板感，对照改前改后的同尺寸截图并验证关键操作。"
